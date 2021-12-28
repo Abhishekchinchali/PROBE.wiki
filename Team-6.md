@@ -13,5 +13,5 @@
 ## OUR MOTO..
 ### TEAM WORK
 
-![Team work](https://image.shutterstock.com/image-vector/teamwork-page-infographics-cartoon-style-260nw1442307026.jpg)
 
+![](https://resume-example.com/wp-content/uploads/2021/03/teamwork-concept-on-the-brown-wooden-table-background.jpg)
